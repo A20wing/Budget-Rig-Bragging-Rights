@@ -43,3 +43,5 @@
 
 <img width="1920" height="1037" alt="5600xt爆显存跑32k速度" src="https://github.com/user-attachments/assets/b080451f-7026-4b42-a95f-4f7cd2fcb2cf" />
 <img width="1920" height="1031" alt="5600xt爆显存跑24k速度" src="https://github.com/user-attachments/assets/0fbf1faf-4210-4a85-92ab-18d59d4df6e9" />
+<img width="909" height="570" alt="配置" src="https://github.com/user-attachments/assets/330af250-020e-43c0-aa82-b849daf43d19" />
+
